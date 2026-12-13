@@ -1,0 +1,14 @@
+name: this is second workflow
+on: push
+jobs:
+  second_job:
+    runs-on: ubunut-latest
+    steps:
+      - name: second job
+        run: echo "this is second workflow"
+    
+  third_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: third job
+        run: echo "this is third workflow"
